@@ -1,5 +1,5 @@
 # Monte-Carlo-Excel-with-Python
-A spreadsheet I created utilizing Monte Carlo simulation programmed with Python in Excel. I created this because my father works for a gas company, and the Engineering Estimator needed help with a spreadsheet. He said that he made it with MATLAB but it stopped working for him. So I created it using Python and implemented easy-to-use inputs for the user.
+A spreadsheet I created utilizing Monte Carlo simulation programmed with Python in Excel. I created this because my father owns Gasteiger Engineering LLC, and he needed a program in Excel to help him with his calculations. So I created it using Python and implemented easy-to-use inputs for the user.
 
 ## Technologies
 * Microsoft Excel
